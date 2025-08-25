@@ -54,7 +54,9 @@ views:
       - property: formula.Is Today
         direction: ASC
     columnSize:
+      note.timeline: 495
 
+```
 
 # Last haircut (or anything else)
 
@@ -78,6 +80,4 @@ views:
     limit: 1
 
 ```
-      note.timeline: 495
 
-```
